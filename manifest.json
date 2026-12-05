@@ -3,8 +3,8 @@
   "name": "__MSG_extensionName__",
   "description": "__MSG_extensionDescription__",
   "default_locale": "ja",
-  "version": "1.1.1",
-  "author": "K-Tech-Studio",
+  "version": "1.1.2",
+  "author": "K-Tech Lab",
   "browser_specific_settings": {
     "gecko": {
       "id": "mail-note-copy@k-tech-studio.com",
