@@ -2,7 +2,7 @@
 
 Thunderbird add-on that saves the selected email as a Markdown note. You choose the location in Thunderbird’s save dialog.
 
-**Version:** 1.1.1  
+**Version:** 1.1.2  
 **Thunderbird:** 115.0 or later  
 **Add-on ID:** `mail-note-copy@k-tech-studio.com`  
 **Gallery:** https://addons.thunderbird.net/addon/mail-note-copy/  
